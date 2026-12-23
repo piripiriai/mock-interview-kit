@@ -50,3 +50,5 @@ Cover the follow-ups. Answer the opening question on paper. Reveal the twist, cr
 Instead of “be more technical,” try “You said retries were safe. Walk me through exactly what happens if the first request succeeds but the reply never arrives.” End with one retry, while the example is still fresh.
 
 More rounds are available in the [question bank](https://github.com/piripiriai/interview-questions). All scenarios here are fictional.
+
+For a shorter session, try the [five-minute rehearsal](https://github.com/piripiriai/piripiri-ai/wiki/Mock-interview). Find more practice formats in the [PiriPiri AI](https://piripiriai.com/) [practice library](https://piripiriai.github.io/).
